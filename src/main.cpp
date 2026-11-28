@@ -1,6 +1,6 @@
 #include <iostream>
  
 int main() {
-    std::cout << "I ZADOLBALAS!" << std::endl;
+    std::cout << "XXXXX" << std::endl;
     return 0;
 }
